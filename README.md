@@ -34,8 +34,8 @@ public class GuilhermeViana {
   <img src="cartoes/linguagens-claro.svg?v=828a8218" alt="Linguagens usadas nos meus repositórios, por bytes de código" width="49%">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cartoes/numeros-escuro.svg?v=3ab2c94f">
-  <img src="cartoes/numeros-claro.svg?v=cb100278" alt="Números do perfil: repositórios, contribuições, commits, pull requests e sequências" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="cartoes/numeros-escuro.svg?v=08c09176">
+  <img src="cartoes/numeros-claro.svg?v=3c57b58d" alt="Números do perfil: repositórios, contribuições, commits, pull requests e sequências" width="49%">
 </picture>
 
 <picture>
