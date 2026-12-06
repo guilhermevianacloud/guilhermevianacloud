@@ -34,13 +34,13 @@ public class GuilhermeViana {
   <img src="cartoes/linguagens-claro.svg?v=828a8218" alt="Linguagens usadas nos meus repositórios, por bytes de código" width="49%">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cartoes/numeros-escuro.svg?v=32048165">
-  <img src="cartoes/numeros-claro.svg?v=b8f08017" alt="Números do perfil: repositórios, contribuições, commits, pull requests e sequências" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="cartoes/numeros-escuro.svg?v=f5000f99">
+  <img src="cartoes/numeros-claro.svg?v=4e4df108" alt="Números do perfil: repositórios, contribuições, commits, pull requests e sequências" width="49%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cartoes/atividade-escuro.svg?v=490a85b6">
-  <img src="cartoes/atividade-claro.svg?v=200d7033" alt="Contribuições por semana nos últimos 12 meses" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="cartoes/atividade-escuro.svg?v=e9cb09ee">
+  <img src="cartoes/atividade-claro.svg?v=330afecf" alt="Contribuições por semana nos últimos 12 meses" width="100%">
 </picture>
 
 </div>
